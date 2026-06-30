@@ -27,7 +27,7 @@ A RESTful API built with **Node.js**, **Express.js**, and **MongoDB** that allow
 - RESTful API Architecture
 - Input Validation
 - Error Handling
-- Environment Variables using dotenv
+- Environment Variables using **dotenv**
 - MVC Folder Structure
 
 ---
@@ -40,6 +40,7 @@ A RESTful API built with **Node.js**, **Express.js**, and **MongoDB** that allow
 - Mongoose
 - dotenv
 - Nodemon
+- Postman
 
 ---
 
@@ -111,7 +112,7 @@ npm start
 
 The server will run at:
 
-```
+```text
 http://localhost:8081
 ```
 
@@ -122,7 +123,7 @@ http://localhost:8081
 ## 👤 User APIs
 
 | Method | Endpoint | Description |
-|--------|----------|-------------|
+|---------|----------|-------------|
 | POST | `/api/user/register` | Register User |
 | POST | `/api/user/login` | Login User |
 | GET | `/api/user` | Get All Users |
@@ -135,7 +136,7 @@ http://localhost:8081
 ## 📚 Book APIs
 
 | Method | Endpoint | Description |
-|--------|----------|-------------|
+|---------|----------|-------------|
 | POST | `/api/book` | Add Book |
 | GET | `/api/book` | Get All Books |
 | GET | `/api/book/:id` | Get Book by ID |
@@ -146,67 +147,63 @@ http://localhost:8081
 
 ## 🧪 API Testing
 
-You can test the API using:
-
-- Postman
+You can test all API endpoints using **Postman**.
 
 ---
 
-## 📸 API Screenshots
+# 📸 API Screenshots
 
-Create an **images** folder in your project and add your screenshots.
+### 👤 Register User
 
-```text
-images/
-├── register-user.png
-├── login-user.png
-├── get-all-users.png
-├── get-user-by-id.png
-├── add-book.png
-├── get-all-books.png
-├── get-book-by-id.png
-├── update-book.png
-└── delete-book.png
-```
-
-Then add them like this:
-
-```markdown
-### Register User
-
-![Register User](images/register-user.png)
-
-### Login User
-
-![Login User](images/login-user.png)
-
-### Get All Users
-
-![Get All Users](images/get-all-users.png)
-
-### Get User by ID
-
-![Get User by ID](images/get-user-by-id.png)
-
-### Add Book
-
-![Add Book](images/add-book.png)
-
-### Get All Books
-
-![Get All Books](images/get-all-books.png)
-```
+![Register User](./img/registeruser.png)
 
 ---
 
-## 🎥 Demo Video
+### 🔐 Login User
 
-Add your project demo video link here.
+![Login User](./img/login.png)
 
-Example:
+---
+
+### 👥 Get All Users
+
+![Get All Users](./img/getalluser.png)
+
+---
+
+### 👤 Get User By ID
+
+![Get User By ID](./img/getuserbyid.png)
+
+---
+
+### 📚 Add Book
+
+![Add Book](./img/addbook.png)
+
+---
+
+### 📚 Get All Books
+
+![Get All Books](./img/getallbook.png)
+
+---
+
+### 📚 Get Book By ID
+
+![Get Book By ID](./img/getbookbyid.png)
+
+---
+
+## 🎥 Project Demo Video
+
+Watch the project demo here:
 
 ```
+https://your-video-link.com
 ```
+
+Replace the above link with your YouTube, Google Drive, or Loom video.
 
 ---
 
