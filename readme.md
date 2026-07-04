@@ -195,14 +195,6 @@ You can test all API endpoints using **Postman**.
 
 ---
 
-## 🎥 Project Demo Video
-
-Watch the project demo here:
-
-```
-https://your-video-link.com
-```
-
 Replace the above link with your YouTube, Google Drive, or Loom video.
 
 ---
